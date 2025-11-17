@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>A N R Global — UI Kit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary-green:#1F3A32;
+      --dark-green:#162822;
+      --light-green:#A9B8B0;
+      --gold:#CDAA58;
+      --beige:#E7E1D5;
+      --ui-neutral:#F4F4F4;
+      --text-primary:#1C1C1C;
+      --text-secondary:#444444;
+      --border:#D7D7D7;
+      --success:#2BA84A;
+      --alert:#E54B4B;
+    }
+    body{font-family:Inter, sans-serif; color:var(--text-primary); margin:0; background:#fff;}
+    .container{max-width:1100px; margin:48px auto; padding:24px;}
+    header{display:flex; align-items:center; gap:18px; margin-bottom:30px;}
+    header img{height:70px;}
+    h1{font-family:'Playfair Display', serif; font-size:36px; margin:0 0 8px 0;}
+    p.lead{color:var(--text-secondary); margin:0 0 24px 0;}
+
+    /* Palette */
+    .palette{display:flex; gap:12px; flex-wrap:wrap; margin-bottom:36px;}
+    .swatch{width:160px; height:120px; border-radius:8px; color:white; padding:12px; box-sizing:border-box; position:relative;}
+    .swatch small{opacity:0.85; display:block; margin-top:8px; font-size:13px;}
+    .swatch .hex{position:absolute; bottom:8px; right:10px; font-size:12px; opacity:0.9;}
+    /* Typography */
+    .typo{display:grid; gap:12px; margin-bottom:36px;}
+    .typo h2{font-family:'Playfair Display', serif; margin:0; font-size:22px;}
+    .h1{font-family:'Playfair Display', serif; font-size:48px; margin:6px 0;}
+    .h2{font-family:'Playfair Display', serif; font-size:36px; margin:6px 0;}
+    .h3{font-family:'Playfair Display', serif; font-size:28px; margin:6px 0;}
+    .body-lg{font-size:18px;}
+    .body{font-size:16px;}
+    .muted{color:var(--text-secondary);}
+
+    /* Buttons */
+    .buttons{display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:36px;}
+    .btn{padding:12px 24px; border-radius:6px; font-weight:600; cursor:pointer; border:0; font-size:15px;}
+    .btn-primary{background:var(--primary-green); color:white; box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+    .btn-primary:hover{background:var(--dark-green);}
+    .btn-outline{background:transparent; border:2px solid var(--primary-green); color:var(--primary-green);}
+    .btn-ghost{background:transparent; color:var(--primary-green); text-decoration:underline; padding:8px 12px; border-radius:4px;}
+
+    /* Cards */
+    .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:36px;}
+    .card{background:#fff; border:1px solid var(--border); border-radius:14px; padding:16px; box-shadow:0 4px 12px rgba(0,0,0,0.05);}
+    .card img{width:100%; height:140px; object-fit:cover; border-radius:8px; margin-bottom:10px;}
+    .card h4{font-family:'Playfair Display', serif; margin:6px 0; font-size:18px;}
+    .card p{color:var(--text-secondary); font-size:14px; margin:0 0 8px 0;}
+
+    /* Forms */
+    .form-row{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px;}
+    .input, textarea, select{width:100%; padding:12px 14px; border:1px solid var(--border); border-radius:8px; font-size:15px;}
+    textarea{height:120px; resize:vertical;}
+
+    /* Table */
+    table{width:100%; border-collapse:collapse; margin-bottom:36px;}
+    table th{background:var(--beige); padding:12px; text-align:left; font-weight:600; border:1px solid var(--border);}
+    table td{padding:12px; border:1px solid var(--border); font-size:14px; color:var(--text-secondary);}
+
+    /* Footer small */
+    .note{font-size:13px; color:var(--text-secondary); margin-top:8px;}
+
+    /* responsive */
+    @media (max-width:900px){
+      .cards{grid-template-columns:repeat(2,1fr);}
+      .form-row{grid-template-columns:1fr;}
+      .palette .swatch{width:48%;}
+    }
+    @media (max-width:560px){
+      .cards{grid-template-columns:1fr;}
+      .palette .swatch{width:100%;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="/mnt/data/A N R Global_logo_final.png" alt="ANR Logo">
+      <div>
+        <h1>A N R Global — UI Kit</h1>
+        <p class="lead">Component library and visual system built from the brand tokens.</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Color Palette</h2>
+      <div class="palette">
+        <div class="swatch" style="background:var(--primary-green)">
+          <strong>Primary Green</strong>
+          <small>Usage: Headings, CTAs</small>
+          <span class="hex">#1F3A32</span>
+        </div>
+        <div class="swatch" style="background:var(--dark-green)">
+          <strong>Dark Green</strong>
+          <small>Usage: Footer, hover</small>
+          <span class="hex">#162822</span>
+        </div>
+        <div class="swatch" style="background:var(--light-green); color:#0b2b20;">
+          <strong>Light Green</strong>
+          <small>Usage: Accents, borders</small>
+          <span class="hex">#A9B8B0</span>
+        </div>
+        <div class="swatch" style="background:var(--gold)">
+          <strong>Gold Accent</strong>
+          <small>Usage: highlights</small>
+          <span class="hex">#CDAA58</span>
+        </div>
+        <div class="swatch" style="background:var(--beige); color:#1c1c1c;">
+          <strong>Beige</strong>
+          <small>Usage: section backgrounds</small>
+          <span class="hex">#E7E1D5</span>
+        </div>
+        <div class="swatch" style="background:var(--ui-neutral); color:#1c1c1c;">
+          <strong>UI Neutral</strong>
+          <small>Usage: cards, forms</small>
+          <span class="hex">#F4F4F4</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="typo">
+      <h2>Typography</h2>
+      <div>
+        <div class="h1">Playfair Display — H1 Hero Title</div>
+        <div class="h2">Playfair Display — H2 Section Title</div>
+        <div class="h3">Playfair Display — H3 Card Title</div>
+        <p class="body-lg">Body Large — Inter 18px. Use for summaries and lead text.</p>
+        <p class="body muted">Body Regular — Inter 16px. Use for body copy and descriptions.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Buttons</h2>
+      <div class="buttons">
+        <button class="btn btn-primary">Primary Action</button>
+        <button class="btn btn-outline">Secondary Action</button>
+        <button class="btn btn-ghost">Text Link</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cards</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=60" alt="produce">
+          <h4>Fresh Red Onions</h4>
+          <p>Export-grade red onions sourced from top Indian farms, packed hygienically for international shipment.</p>
+          <button class="btn btn-outline">View Details</button>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1522252234503-e356532cafd5?auto=format&fit=crop&w=800&q=60" alt="tools">
+          <h4>Industrial Hoses</h4>
+          <p>PTFE and stainless steel hoses for chemical and petrochemical industries — tested to international standards.</p>
+          <button class="btn btn-outline">View Details</button>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=800&q=60" alt="biofuel">
+          <h4>Bio Coal Briquettes</h4>
+          <p>High-calorific, low-ash biomass briquettes ideal for industrial boilers and sustainable energy applications.</p>
+          <button class="btn btn-outline">Contact Sales</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Form Elements</h2>
+      <form>
+        <div class="form-row">
+          <input class="input" placeholder="Full name" />
+          <input class="input" placeholder="Company" />
+        </div>
+        <div class="form-row">
+          <input class="input" placeholder="Email" />
+          <input class="input" placeholder="Phone" />
+        </div>
+        <div style="margin-bottom:12px;">
+          <select class="input">
+            <option>Product of interest</option>
+            <option>Red Onions</option>
+            <option>G4 Green Chilli</option>
+            <option>Industrial Hoses</option>
+          </select>
+        </div>
+        <div style="margin-bottom:12px;">
+          <textarea placeholder="Message"></textarea>
+        </div>
+        <button type="button" class="btn btn-primary">Send Enquiry</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Specification Table</h2>
+      <table>
+        <thead>
+          <tr><th>Parameter</th><th>Value</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Product</td><td>Fresh Red Onion</td></tr>
+          <tr><td>Variety</td><td>Nasik Red / Bangalore Rose</td></tr>
+          <tr><td>Size</td><td>25–75 mm</td></tr>
+          <tr><td>Packaging</td><td>5kg / 10kg / 25kg Mesh Bags</td></tr>
+          <tr><td>MOQ</td><td>20 MT (1 x 40ft container)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Notes</h2>
+      <p class="note">This UI kit demonstrates the core components and visual tokens for A N R Global. Use the CSS variables at the top for rapid theming and export tokens into your design tool.</p>
+    </section>
+
+    <footer style="margin-top:40px; border-top:1px solid var(--border); padding-top:16px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap;">
+        <div><strong>A N R Global Pvt. Ltd.</strong><div class="note">Trusted partner in global trade.</div></div>
+        <div class="note">Made with the brand system • Color tokens • Typography • Components</div>
+        <div class="note">© ANR Global</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
